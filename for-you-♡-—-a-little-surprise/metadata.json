@@ -1,0 +1,6 @@
+{
+  "name": "For You ♡ — A Little Surprise",
+  "description": "เว็บแอปพลิเคชันเซอร์ไพรส์คนพิเศษสไตล์พาสเทลซากุระ พร้อมซองจดหมาย ดอกไม้บาน เครื่องเล่นเพลงคาสเซ็ท วิดีโอความทรงจำ และแดชบอร์ดความทรงจำของเรา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
